@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="50%" stop-color="#0b1224"/>
+      <stop offset="100%" stop-color="#050912"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="18%" cy="12%" r="52%">
+      <stop offset="0%" stop-color="#1e40af" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#1e40af" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="86%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#0891b2" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#0891b2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="58%" cy="104%" r="58%">
+      <stop offset="0%" stop-color="#4338ca" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#4338ca" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="24%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="72%" stop-color="#818cf8" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" fill="none" stroke="#93a6cc" stroke-opacity="0.07" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.1" fill="#93a6cc" fill-opacity="0.16"/>
+    </pattern>
+    <pattern id="hex" width="96" height="84" patternUnits="userSpaceOnUse">
+      <path d="M24 1 L72 1 L96 42 L72 83 L24 83 L0 42 Z" fill="none" stroke="#60a5fa" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#base)"/>
+  <rect width="1600" height="1000" fill="url(#glowA)"/>
+  <rect width="1600" height="1000" fill="url(#glowB)"/>
+  <rect width="1600" height="1000" fill="url(#glowC)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <rect x="900" y="0" width="700" height="1000" fill="url(#hex)" opacity="0.7"/>
+
+  <!-- 城市天际线剪影 -->
+  <g fill="#0d1730" fill-opacity="0.92">
+    <path d="M0 1000V790h70v-90h52v90h44v-150h66v150h58v-110h80v110h44v-190h72v190h60v-80h90v80h52v-140h84v140h66v-100h76v100h58v-170h70v170h84v-70h96v70h60v-130h74v130h90v-90h80v90h70v210z"/>
+  </g>
+  <g stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.2" fill="none">
+    <path d="M0 790h70v-90h52v90h44v-150h66v150h58v-110h80v110h44v-190h72v190h60v-80h90v80h52v-140h84v140h66v-100h76v100h58v-170h70v170h84v-70h96v70h60v-130h74v130h90v-90h80v90h70"/>
+  </g>
+
+  <!-- 道路 / 车路云数据流 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M-40 880 C 280 760, 420 930, 720 790 S 1180 620, 1660 740" stroke="url(#flow)" stroke-width="3" opacity="0.85"/>
+    <path d="M-40 930 C 300 820, 520 970, 820 850 S 1240 700, 1660 810" stroke="url(#flow)" stroke-width="1.8" opacity="0.55"/>
+    <path d="M120 1010 C 340 780, 620 860, 860 690 S 1300 540, 1660 620" stroke="url(#flow)" stroke-width="1.6" opacity="0.45"/>
+    <path d="M-20 700 C 320 640, 540 760, 900 640 S 1340 460, 1640 520" stroke="#60a5fa" stroke-opacity="0.20" stroke-width="1.2"/>
+  </g>
+
+  <!-- 网络节点与连线 -->
+  <g stroke="#7dd3fc" stroke-opacity="0.34" stroke-width="1" fill="none">
+    <path d="M250 250 L470 180 L690 300 L910 210 L1130 330 L1360 240"/>
+    <path d="M250 250 L400 430 L690 300 L860 500 L1130 330 L1290 520"/>
+    <path d="M470 180 L400 430 L200 520 M910 210 L1130 330 L1290 520 M1360 240 L1290 520"/>
+  </g>
+  <g fill="#7dd3fc">
+    <circle cx="250" cy="250" r="4" opacity="0.75"/><circle cx="470" cy="180" r="5" opacity="0.85"/>
+    <circle cx="690" cy="300" r="6" opacity="0.95"/><circle cx="910" cy="210" r="4" opacity="0.7"/>
+    <circle cx="1130" cy="330" r="5" opacity="0.8"/><circle cx="1360" cy="240" r="4" opacity="0.7"/>
+    <circle cx="400" cy="430" r="4" opacity="0.7"/><circle cx="860" cy="500" r="5" opacity="0.8"/>
+    <circle cx="1290" cy="520" r="4" opacity="0.65"/><circle cx="200" cy="520" r="3.5" opacity="0.6"/>
+  </g>
+  <g fill="#38bdf8" opacity="0.16" filter="url(#blur)">
+    <circle cx="690" cy="300" r="46"/><circle cx="1130" cy="330" r="34"/><circle cx="250" cy="250" r="30"/>
+  </g>
+
+  <!-- 中央留白遮罩，保证正文对比度 -->
+  <radialGradient id="veil" cx="50%" cy="42%" r="62%">
+    <stop offset="0%" stop-color="#070b14" stop-opacity="0.66"/>
+    <stop offset="55%" stop-color="#070b14" stop-opacity="0.30"/>
+    <stop offset="100%" stop-color="#070b14" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="1600" height="1000" fill="url(#veil)"/>
+</svg>

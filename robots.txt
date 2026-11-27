@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 百度/必应等可全站抓取；如后续有私有目录，可在此 Disallow 单独屏蔽
+Sitemap: https://ai-liuzhangwei-lab.com/sitemap.xml
